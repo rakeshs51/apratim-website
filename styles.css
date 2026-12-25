@@ -82,3 +82,49 @@ li b{color:#4cf0b4;font-weight:600}
 .end .backers{justify-content:center}
 footer{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:center;align-items:center;padding:36px 20px;font-size:14px;border-top:1px solid rgba(255,255,255,.14)}
 @media (max-width:860px){.secure,.split,.head,.trio,.steps,.clips,.versus{grid-template-columns:1fr}nav a:not(.cta){display:none}}
+
+/* Horizontal-style light theme */
+body{background:#fff;color:#14161a}
+header{background:rgba(255,255,255,.96);border-bottom:1px solid #e7e8ea}
+.logo{height:40px}
+nav a:hover{color:#0b63ff}
+.cta{background:#0b63ff;color:#fff;border:0;border-radius:6px}
+nav .cta:hover{color:#fff}
+h2 b{font-weight:600}
+.hero{background:none;padding:clamp(48px,7vw,96px) 0 40px}
+h1{max-width:980px}
+h1 b{font-weight:600}
+.lead,.sub,.head p{color:#5b6069}
+.lead{max-width:620px}
+.btn{background:#0b63ff;color:#fff;border-radius:6px}
+.link{border-color:#c8cbd0}
+.backrow{border-top:1px solid #e7e8ea;margin-top:44px;padding-top:24px}
+.backrow .backers{margin-top:0}
+.badge{border:1px solid #e7e8ea;border-radius:8px}
+.frame{margin-top:44px;background:linear-gradient(160deg,#eef1f6,#e3e7ee);border-radius:24px;padding:clamp(14px,4vw,48px)}
+.frame video{border-radius:10px}
+figcaption,.cap{color:#5b6069}
+.clients{border-block:1px solid #e7e8ea}
+.alt,.dark{background:#f7f7f8}
+.trio a,.secure article,.versus article{background:#fff;border:1px solid #e7e8ea;border-radius:12px;overflow:hidden}
+.dark .trio a:hover,.trio a:hover{border-color:#0b63ff}
+small,li b,.quote,.tag b{color:#0b63ff}
+.trio p,.steps p,.clips figcaption,.secure p{color:#5b6069}
+.clips b{color:#14161a}
+.clips video,.ba{border-radius:10px;background:#14161a}
+.ba span{color:#fff}
+.ba i{background:#0b63ff}
+li,.steps article{border-color:#e7e8ea}
+.tag{border:0;padding:0;color:#5b6069}
+.chips span{border-color:#dcdee2;border-radius:6px;background:#fff}
+.shot{border-color:#e7e8ea;border-radius:12px}
+.versus .now{background:#14161a;color:#fff}
+.versus .now li{border-color:#33363d}
+.versus .now small{color:#7fb0ff}
+footer{border-color:#e7e8ea}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.tiles figure{position:relative;border-radius:12px;overflow:hidden}
+.tiles img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.tiles figcaption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:56px 16px 14px;color:#fff;font-size:17px;line-height:1.3;background:linear-gradient(transparent,rgba(0,0,0,.82))}
+@media (max-width:860px){.tiles{grid-template-columns:1fr 1fr}}
+.photo p{color:#fff}
