@@ -82,3 +82,6 @@ li b{color:#4cf0b4;font-weight:600}
 .end .backers{justify-content:center}
 footer{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:center;align-items:center;padding:36px 20px;font-size:14px;border-top:1px solid rgba(255,255,255,.14)}
 @media (max-width:860px){.secure,.split,.head,.trio,.steps,.clips,.versus{grid-template-columns:1fr}nav a:not(.cta){display:none}}
+.herov img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.frame .herov img{aspect-ratio:21/9;border-radius:10px}
+.clips img{width:100%;aspect-ratio:4/3;object-fit:cover}
