@@ -32,7 +32,7 @@ section[id]{scroll-margin-top:60px}
 figcaption,.cap{font-size:14px;color:#cfe0fb;margin-top:10px}
 .clients{background:#fff;color:#4a5872;padding:28px 20px;text-align:center;font-size:14px}
 .clients .row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px 44px;margin-top:16px}
-.clients img{max-height:40px;max-width:130px;object-fit:contain}
+.clients img{height:64px;width:auto;max-width:230px;object-fit:contain}
 .band{padding:clamp(64px,8vw,112px) 0}
 .alt{background:#004b9f}
 .dark{background:#08396f}
@@ -70,6 +70,14 @@ li b{color:#4cf0b4;font-weight:600}
 .photo img{width:100%;height:clamp(300px,44vw,600px);object-fit:cover}
 .photo p{position:absolute;left:0;right:0;bottom:0;padding:80px 20px 28px;text-align:center;font-size:clamp(22px,3vw,36px);background:linear-gradient(transparent,rgba(3,26,54,.9))}
 .versus{grid-template-columns:1fr 1fr}
+.trio{grid-template-columns:repeat(4,1fr)}
+.clips.two{grid-template-columns:1fr 1fr}
+.clips.two video{aspect-ratio:16/9;object-fit:cover}
+.cap a{text-decoration:underline}
+.split.wide{grid-template-columns:1.7fr 1fr}
+.herov img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.player video{width:100%;aspect-ratio:16/9;background:#05264c;border:1px solid rgba(255,255,255,.25)}
+@media (max-width:1060px){nav{gap:14px}.trio{grid-template-columns:1fr 1fr}.split.wide{grid-template-columns:1fr}}
 .secure{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .secure article{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);padding:28px}
 .secure h3{font-size:19px;margin:22px 0 10px}
@@ -81,7 +89,4 @@ li b{color:#4cf0b4;font-weight:600}
 .versus .now small{color:#00805a}
 .end .backers{justify-content:center}
 footer{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:center;align-items:center;padding:36px 20px;font-size:14px;border-top:1px solid rgba(255,255,255,.14)}
-@media (max-width:860px){.secure,.split,.head,.trio,.steps,.clips,.versus{grid-template-columns:1fr}nav a:not(.cta){display:none}}
-.herov img{width:100%;aspect-ratio:3/2;object-fit:cover}
-.frame .herov img{aspect-ratio:21/9;border-radius:10px}
-.clips img{width:100%;aspect-ratio:4/3;object-fit:cover}
+@media (max-width:860px){.secure,.split,.split.wide,.head,.trio,.steps,.clips,.clips.two,.versus{grid-template-columns:1fr}.clients img{height:44px;max-width:150px}nav a:not(.cta){display:none}}
