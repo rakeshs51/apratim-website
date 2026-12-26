@@ -1,5 +1,3 @@
 {
-  "rewrites": [
-    { "source": "/", "destination": "/Apratim Website.dc.html" }
-  ]
+  "cleanUrls": true
 }
