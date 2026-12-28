@@ -158,3 +158,19 @@ nav{display:none}.bar .btn{margin-left:auto}
 .rows div{grid-template-columns:minmax(0,1fr);gap:4px}
 .det .tag{display:none}.det .box{stroke-width:5}.feed>span{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cam,.feed .rec::before{animation:none}}
+.plan{margin:0;background:#0a1430;color:#c7d2ea;border-radius:8px;padding:clamp(18px,2.6vw,32px);font-variant-numeric:tabular-nums}
+.pstats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.14)}
+.pstats p{font-size:14px;color:#9fb0d4;line-height:1.4}.pstats b{display:block;font-size:clamp(26px,3vw,38px);font-weight:650;font-stretch:112%;color:#fff;line-height:1.15}
+.pstats .hot b{color:#ff8589}
+.pscroll{overflow-x:auto}.pgrid{min-width:680px}
+.pr{display:grid;grid-template-columns:200px repeat(7,minmax(0,1fr));column-gap:4px;align-items:center;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.pr p{grid-column:1;grid-row:1;font-size:14px;white-space:nowrap}.pr p b{color:#fff;margin-right:10px}
+.pr span{grid-row:1;font-size:12.5px;font-weight:600;line-height:26px;padding:0 8px;border-radius:3px;white-space:nowrap;overflow:hidden}
+.ph{padding:14px 0 8px;color:#9fb0d4}.ph i{font-style:normal;font-size:13px;padding-left:8px}.ph p{font-size:13px}
+.plan .pl{--c:#26407a;--t:#fff}.plan .rel{--c:#1657d9;--t:#fff}.plan .go{--c:#a9c2ff;--t:#0a1430}.plan .over{--c:#e5484d;--t:#fff}
+.plan .mt{--c:repeating-linear-gradient(135deg,#3a4566 0 4px,#232e4e 4px 8px);--t:#fff}
+.pr span{background:var(--c);color:var(--t)}
+.plan figcaption{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;color:#9fb0d4;font-size:13px}
+.plan .k::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--c);margin-right:6px}
+.plan figcaption em{font-style:normal;margin-left:auto}
+@media (max-width:920px){.pstats{grid-template-columns:repeat(2,1fr)}.pr{grid-template-columns:96px repeat(7,minmax(0,1fr))}.pr p{font-size:13px;white-space:normal;line-height:1.3}.pr p b{display:block}.pgrid{min-width:600px}}
