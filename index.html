@@ -67,8 +67,9 @@ live.addEventListener('playing',()=>{if(live.dataset.rest)live.classList.add('on
 const rail=[...walk.querySelectorAll('.rail button')];rail.forEach((b,k)=>b.addEventListener('click',()=>scrollTo({top:walk.offsetTop-68+offs()[k],behavior:'smooth'})));
 const offs=()=>stops.map(s=>s.offsetTop-stops[0].offsetTop),FX=[.74,.55,.52,.66,.55,.68];
 function pos(){const o=offs(),y=Math.max(0,scrollY-walk.offsetTop+68);let n=0;while(n<4&&y>=o[n+1])n++;const p=Math.min(5,n+(y-o[n])/(o[n+1]-o[n])),i=Math.min(4,Math.floor(p)),t=Math.min(1,Math.max(0,(p-i-.18)/.64));return{p,f:Math.round((i+t)*24),rest:t===0||t===1}}
-function cover(el,w0,h0,W,H,fx){const s=Math.max(W/w0,H/h0),w=w0*s,h=h0*s;const x=small.matches?Math.min(0,Math.max(W-w,W/2-w*fx)):(W-w)*.7;return[x,(H-h)*.3,w,h]}
+function cover(el,w0,h0,W,H,fx){if(small.matches)H*=.72;const s=Math.max(W/w0,H/h0),w=w0*s,h=h0*s;const x=small.matches?Math.min(0,Math.max(W-w,W/2-w*fx)):(W-w)*.7;return[x,small.matches?0:(H-h)*.3,w,h]}
 function paint(){if(!wide.matches){return}const{p,f,rest}=pos(),at=Math.round(f/24),a=Math.floor(f/24),fx=FX[a]+(FX[Math.min(5,a+1)]-FX[a])*(f/24-a);
+ stops.forEach((s,k)=>{const c=s.lastElementChild,o=small.matches?Math.min(1,Math.max(0,1-(Math.abs(p-k)-.14)/.22)):1;c.style.opacity=o;c.style.visibility=o?'':'hidden'});
  rail.forEach((b,k)=>k===at?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'));scrim.style.opacity=Math.max(0,1-p*2.2);
  const box=cover(seen,1920,1080,cv.clientWidth,cv.clientHeight,fx);[live,seen].forEach(e=>Object.assign(e.style,{left:box[0]+'px',top:box[1]+'px',width:box[2]+'px',height:box[3]+'px'}));
  if(rest){live.dataset.rest=1;if(cur!==at){cur=at;live.classList.remove('on');live.poster='assets/stop-'+at+'.jpg';live.src='assets/loop-'+at+'.mp4';live.play().catch(()=>{})}else if(!live.classList.contains('on')){live.currentTime=0;live.play().catch(()=>{});live.classList.add('on')}}

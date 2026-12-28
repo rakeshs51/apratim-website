@@ -176,11 +176,13 @@ nav{display:none}.bar .btn{margin-left:auto}
 @media (max-width:920px){.pstats{grid-template-columns:repeat(2,1fr)}.pr{grid-template-columns:96px repeat(7,minmax(0,1fr))}.pr p{font-size:13px;white-space:normal;line-height:1.3}.pr p b{display:block}.pgrid{min-width:600px}}
 .tap{display:none;font-size:13px;color:var(--mute);margin-top:8px}
 @media (max-width:899px) and (prefers-reduced-motion:no-preference){
-.stage{position:sticky;top:68px;height:46vh;height:46svh;z-index:2}.scrim,.walk .rail{display:none}
-.stops{margin-top:0;position:relative}
-.stop{display:flex;align-items:flex-start;height:auto;min-height:54vh;min-height:54svh;padding:0;pointer-events:none}
-.walk .card,.walk .stop.first .card{width:100%;max-width:none;background:none;border:0;box-shadow:none;padding:24px 20px}
-.walk .copy{width:100%;padding:22px 20px 40px}.walk .copy h1{font-size:30px}.walk .copy>p{margin-top:12px;font-size:16px}.walk .copy .btns{margin-top:18px}.walk .copy .backers{margin-top:20px}}
+.stage{height:calc(100vh - 68px);height:calc(100lvh - 68px)}.walk .rail{display:none}
+.stage canvas{background:#070b16 url(assets/stop-0.jpg) 74% 0/auto 72% no-repeat}
+.scrim{opacity:1!important;background:linear-gradient(0deg,#070b16 0,#070b16 28.5%,rgba(7,11,22,.86) 36%,rgba(7,11,22,.5) 50%,rgba(7,11,22,0) 68%)}
+.stops{margin-top:calc(68px - 100vh);margin-top:calc(68px - 100lvh);z-index:1}
+.stop{display:flex;align-items:flex-end;height:calc(100vh - 68px);height:calc(100svh - 68px);padding:0}
+.walk .card,.walk .stop.first .card{width:100%;max-width:none;background:none;border:0;box-shadow:none;padding:0 20px 28px;text-shadow:0 1px 10px rgba(4,8,20,.9)}
+.walk .copy{width:100%;padding:0 20px 24px;text-shadow:0 1px 10px rgba(4,8,20,.9)}.walk .copy .btn{text-shadow:none}.walk .copy h1{font-size:30px}.walk .copy>p{margin-top:12px;font-size:15.5px;line-height:1.55}.walk .copy .btns{margin-top:16px}.walk .copy .backers{margin-top:16px}}
 @media (max-width:920px){
 .tap{display:block}
 .pscroll{overflow:visible}.pgrid{min-width:0}
