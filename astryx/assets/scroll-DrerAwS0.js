@@ -1,0 +1,1 @@
+var e={decelerationRate:{normal:.998,fast:.99},rubberBand:{coefficient:.55},bounce:{duration:.5,bounce:0},delaysContentTouchesMs:150,scrollToTopRate:.99035};export{e as t};
