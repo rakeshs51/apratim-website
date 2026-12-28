@@ -142,7 +142,7 @@ footer a{text-decoration:none}
 .walk .copy>p{margin-top:20px;max-width:32em;color:#c7d2ea;font-size:17px}
 .walk .copy .backers{margin-top:28px;color:#9fb0d4}.walk .copy .backers img{filter:brightness(0) invert(1);opacity:.85}
 .walk .copy .hint{margin-top:22px;font-size:14px;color:#fff;font-weight:600}
-@media (max-width:899px),(prefers-reduced-motion:reduce){
+@media (prefers-reduced-motion:reduce){
 .walk .copy{width:auto;padding:24px 20px 8px}.walk .copy .hint{display:none}.walk .card{border:0;width:auto}.walk .still{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:74% 50%}
 .stage{display:none}.stops{margin-top:0;pointer-events:auto}
 .stop{display:block;height:auto;padding:0 0 28px}
@@ -174,3 +174,20 @@ nav{display:none}.bar .btn{margin-left:auto}
 .plan .k::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--c);margin-right:6px}
 .plan figcaption em{font-style:normal;margin-left:auto}
 @media (max-width:920px){.pstats{grid-template-columns:repeat(2,1fr)}.pr{grid-template-columns:96px repeat(7,minmax(0,1fr))}.pr p{font-size:13px;white-space:normal;line-height:1.3}.pr p b{display:block}.pgrid{min-width:600px}}
+.tap{display:none;font-size:13px;color:var(--mute);margin-top:8px}
+@media (max-width:899px) and (prefers-reduced-motion:no-preference){
+.stage{position:sticky;top:68px;height:46vh;height:46svh;z-index:2}.scrim,.walk .rail{display:none}
+.stops{margin-top:0;position:relative}
+.stop{display:flex;align-items:flex-start;height:auto;min-height:54vh;min-height:54svh;padding:0;pointer-events:none}
+.walk .card,.walk .stop.first .card{width:100%;max-width:none;background:none;border:0;box-shadow:none;padding:24px 20px}
+.walk .copy{width:100%;padding:22px 20px 40px}.walk .copy h1{font-size:30px}.walk .copy>p{margin-top:12px;font-size:16px}.walk .copy .btns{margin-top:18px}.walk .copy .backers{margin-top:20px}}
+@media (max-width:920px){
+.tap{display:block}
+.pscroll{overflow:visible}.pgrid{min-width:0}
+.pr{grid-template-columns:44px repeat(7,minmax(0,1fr));column-gap:2px}
+.pr:not(.ph) p,.ph p{font-size:0}.pr p b{font-size:12px;margin:0}
+.pr span{font-size:0;height:20px;padding:0}.ph i{padding:0;text-align:center}
+.plan figcaption em{margin-left:0;width:100%}
+.screen.bal .tap{margin:0;padding:8px 10px}
+.clips{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:32px -20px 0;padding:0 20px 8px;scroll-padding:0 20px}
+.clips figure{flex:0 0 84%;scroll-snap-align:start}.clips video,.clips .zone video,.clips .people video{aspect-ratio:4/3}}
